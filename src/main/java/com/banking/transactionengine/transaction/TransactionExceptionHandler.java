@@ -13,4 +13,10 @@ public class TransactionExceptionHandler {
         return ResponseEntity.status(HttpStatus.BAD_REQUEST)
                 .body(Map.of("error", "INVALID_TRANSACTION", "message", exception.getMessage()));
     }
+
+    @ExceptionHandler(TransactionConflictException.class)
+    public ResponseEntity<Map<String, String>> handleTransactionConflict(TransactionConflictException exception) {
+        return ResponseEntity.status(HttpStatus.CONFLICT)
+                .body(Map.of("error", "TRANSACTION_CONFLICT", "message", exception.getMessage()));
+    }
 }

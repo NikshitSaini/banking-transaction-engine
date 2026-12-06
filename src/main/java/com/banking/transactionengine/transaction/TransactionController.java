@@ -19,9 +19,11 @@ public class TransactionController {
     @PostMapping
     public ResponseEntity<TransactionResponse> process(@RequestBody TransactionRequest request) {
         TransactionResponse response = transactionService.process(request);
-        HttpStatus status = response.status() == TransactionStatus.REJECTED
-                ? HttpStatus.BAD_REQUEST
-                : HttpStatus.OK;
+        HttpStatus status = switch (response.status()) {
+            case SUCCESS -> HttpStatus.OK;
+            case REJECTED -> HttpStatus.BAD_REQUEST;
+            case FAILED, PROCESSING -> HttpStatus.INTERNAL_SERVER_ERROR;
+        };
         return ResponseEntity.status(status).body(response);
     }
 }

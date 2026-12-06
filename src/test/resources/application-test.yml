@@ -1,0 +1,5 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5433/banking_test
+    username: banking_test
+    password: banking_test

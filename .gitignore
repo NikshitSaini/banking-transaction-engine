@@ -1,4 +1,40 @@
+# Maven build output
 target/
+*.class
+*.jar
+*.war
+dependency-reduced-pom.xml
+
+# IDE files
 .idea/
 *.iml
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+*.swp
+
+# OS files
 .DS_Store
+Thumbs.db
+
+# Logs (runtime logs only; docs/sample-logs.txt is still tracked)
+logs/
+*.log
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.properties
+
+# Local Docker data (if you used a bind mount instead of a named volume)
+pgdata/
+postgres-data/
+
+# Temporary and scratch files
+tmp/
+*.tmp
+*.bak

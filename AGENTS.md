@@ -1,3 +1,5 @@
+Read AGENT_HANDBOOK.md before every task and update its Status section after every task.
+
 # Project Engineering & Reliability Rules (GRAVITAS)
 
 For every coding, debugging, or refactoring request in this repository, you MUST first read `.agents/skills/gravitas/SKILL.md` using your file-reading tool and execute its exact workflow and scripts (such as `gravitas decide` or validator scripts located in `.agents/skills/gravitas/scripts/`).

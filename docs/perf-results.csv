@@ -1,0 +1,5 @@
+workers,hikari_pool_size,total_count,success,rejected,failed,errors,time_ms,tps,reconciliation
+1,32,50000,48189,1811,0,0,212825,234.93,PASS
+5,32,50000,48189,1811,0,0,67461,741.17,PASS
+10,32,50000,48189,1811,0,0,34427,1452.35,PASS
+20,32,50000,48188,1812,0,0,22737,2199.06,PASS
